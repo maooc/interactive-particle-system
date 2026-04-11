@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D 粒子系统可视化</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <div id="canvas-container"></div>
+  
+  <div id="info-panel" class="info-panel hidden">
+    <h3>粒子信息</h3>
+    <p>索引: <span id="particle-index">-</span></p>
+    <p>坐标: <span id="particle-position">-</span></p>
+  </div>
+  
+  <div class="controls-hint">
+    <p>左键拖拽旋转 | 滚轮缩放 | 右键平移 | 点击生成涟漪</p>
+  </div>
+  
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
